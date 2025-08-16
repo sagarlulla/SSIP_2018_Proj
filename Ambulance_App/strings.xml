@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">B</string>
+    <string name="disconnected">DISCONNECTED</string>
+    <string name="list_devices">LIST DEVICES</string>
+    <string name="next">NEXT</string>
+    <string name="patient_id">Patiend_ID</string>
+    <string name="todo">todo</string>
+    <string name="search">SEARCH</string>
+    <string name="connect_bluetooth">CONNECT BLUETOOTH</string>
+    <string name="pulse">pulse</string>
+    <string name="Body_Temperature">Body_Temperature</string>
+    <string name="send">SEND</string>
+    <string name="enter_optional_health_condition">Optional Health___</string>
+    <string name="stop">STOP</string>
+    <string name="pulse_view">PULSE</string>
+</resources>
